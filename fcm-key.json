@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "lechan-odoo",
+  "private_key_id": "9e1d812a135d9fce44d633dff58e87e9c97ffd4a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDqEO7IFqnsUppe\n+hSjxSQk0AkkPSi+BGG3vEyhatQH8LE8B7EVhgWMsphqxoTFLmNOa33KVti1Q0Rb\nAo8X37jTuR8RUlfDfT9fxLrzq8/u5oC/GrfbaARjh98XDD45mi42WUTk5ysGsem0\nyOJo1/ciX62I0Jb5O/Bbj9zE1K8JL3vdpLqoXRcCry+/8A1+SePeku0kFkCP7nKV\ndnYtyAsFDbpcI5k7IxGsictFQDKkkRoliqi6rcQ7KEyb21hPXAcyMOOMGeJs4ymC\nt3Fl4Qwf9gaEGMXG2iUNdH23vjjzMIfqVD/HbEONmsaX7jCdIl0mm3/oIce8LB6v\nBa9wNOApAgMBAAECggEAC12NnqkdEKTVKpn1kRs0PVZdr0UJ+qoPTaLmzKq5h3Ys\nQPg1pNAoalPMu1iO3104hLkK911+sdSFl+64oIXkPWGejNKFAPDOuDl/A3B7DQRj\nyYPEXDLBjcyt7DpTtivSpSByDDReXjma2cSsW79q2GAxdrR8NDdxHR0P8P3LzwQH\nsmthn20XWv/WlVV0um+lvL2fAB8xVti9Xwi3nCoC8W81J/Dn7oKez3yyqwwM21wK\nE7hVmafetrHWPpSVDjmb6cOx7Skr8r7EcOPlq8/gB5qMCE5HZO77YUi07PNN1Lso\nYr8z6dQhLsTeuOZRR3Ris4moU5tEHfBaopGS/baSoQKBgQD/NecqOBStfacBlILI\n7c55mrpezboLeu06AhFcMiIURe3muGSaoV6LyMmC7SO9BT3aTFWfVSMgK9nTACQP\nNrgztzhCjb9MjuI5MWgrDRfMW3r2qOYM5As8Px0dJP99n6zGiQXG58OgSZnHANt2\n6O+Nbn6cdCRBObQU47jbrlbbMQKBgQDqykks3JYkDAuc3rK1QhO/BizYIJD7s1tX\n7YH4WI3NHrj4DLkxSdw6lVXhRdo4P8iV2D+6+4QOBbq4Zzf36+DkznxdRPpNeOfY\nOz19wefPsAA/9G7mZsUmclgVmtTfPh3r0rqExvVSfFUGclN9h0GKZpywMAajWm3b\nGfCHyv4meQKBgQDVq/Ws/WMili87PXH6dFAItCkRssDvV65CgPSz8i1iN+Ik54Ej\njbOw6Rz+BzmCyl6s5HhTfF56Uvx+koGeUzwJ4H60CiV+Har+I4WJdd7U9EqRNXvW\nkx9tA5KGkjFupj9rwdEaZXT+QGEFoowclI3sJfTPXNX13jANxVNCakbCIQKBgHpl\n7BHUCP1PvjoQKo+tm8eou3YMPCjLDqJe8bN6zqmRC5JcZ6rXO1TbBwNCPAm4zqO3\nMToT5nq85+M8BARd1kbRkim5TNdYYVzrPRozHNq7gNXWYn4AM2TglSTmK3UZ19VZ\nbNzNL5TJtjV/IiE9gqBY7/Q1hTBhcwWWlzrjSuzZAoGBAK/jjGMVovsUSTDq2g6a\nUsJtGIGc39262xKL2PrrFu4K7jzSWbX65facFsWfQ/r0b3wQFt2uadCnVX7xqqnX\n3wv43CaHCRAAs9TkvGQpseMaOa3sSMvvYjKVTMSMfnDoLRvNIsbFtiHsVVvQ2YJN\nNzzpXkFA8m5UoYFG0ypxL/Oh\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@lechan-odoo.iam.gserviceaccount.com",
+  "client_id": "111068779617778533039",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40lechan-odoo.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
